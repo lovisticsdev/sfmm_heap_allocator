@@ -1,0 +1,31 @@
+# Build outputs
+bin/
+build/
+
+# Compiler and linker artifacts
+*.o
+!lib/*.o
+*.obj
+*.d
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+
+# Local tooling and editor state
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and diagnostics
+*.log
+core
+core.*
+
+# OS files
+.DS_Store
+Thumbs.db
